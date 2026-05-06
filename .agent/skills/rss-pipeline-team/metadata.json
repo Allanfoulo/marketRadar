@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Multi-agent orchestration skill for coordinating 6 specialized agents (Architect, Backend, Frontend, Reviewer, Integrator, Tester) to build a complete RSS data ingestion pipeline. Manages workflow sequence and handoffs.",
+  "tags": ["multi-agent", "orchestration", "rss", "pipeline", "team-coordination"],
+  "compatibleRoles": ["orchestrator", "project-manager", "lead-developer"],
+  "subSkills": [
+    "architect-agent",
+    "backend-developer",
+    "frontend-developer",
+    "reviewer-agent",
+    "integrator-agent",
+    "tester-agent"
+  ]
+}

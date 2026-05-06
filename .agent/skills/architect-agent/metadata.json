@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Architect agent skill for analyzing existing codebases, understanding patterns, and designing file structures and API contracts for new features. Outputs a detailed structure plan before implementation begins.",
+  "tags": ["architecture", "design", "planning", "codebase-analysis"],
+  "compatibleRoles": ["architect", "tech-lead", "senior-developer"]
+}

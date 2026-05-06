@@ -33,6 +33,8 @@ yarn-error.log*
 .pnpm-debug.log*
 vite-dev*.log
 vite-dev.pid
+mastra-dev*.log
+mastra-dev.pid
 
 # env files (can opt-in for committing if needed)
 .env*

@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Integrator skill for connecting frontend and backend components, verifying data flow types match, and debugging integration issues. Ensures end-to-end functionality works correctly.",
+  "tags": ["integration", "full-stack", "debugging", "data-flow", "api-connection"],
+  "compatibleRoles": ["integrator", "full-stack-developer", "tech-lead"]
+}

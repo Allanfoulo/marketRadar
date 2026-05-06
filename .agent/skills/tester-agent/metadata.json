@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Tester skill for running development servers, executing manual browser tests, checking console errors, and verifying acceptance criteria. Provides detailed test reports with pass/fail status.",
+  "tags": ["testing", "qa", "browser-testing", "manual-testing", "acceptance-criteria"],
+  "compatibleRoles": ["tester", "qa-engineer", "manual-tester"]
+}

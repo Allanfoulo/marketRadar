@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Code reviewer skill for examining implementations against TypeScript standards, existing patterns, and best practices. Runs tsc --noEmit, identifies issues with severity levels, and provides specific fix suggestions.",
+  "tags": ["code-review", "typescript", "quality", "linting", "best-practices"],
+  "compatibleRoles": ["code-reviewer", "senior-developer", "tech-lead"]
+}

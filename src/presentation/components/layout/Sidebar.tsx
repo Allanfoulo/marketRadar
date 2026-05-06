@@ -4,18 +4,22 @@ import {
   ListFilter,
   Lightbulb,
   TrendingUp,
+  Bot,
   Settings,
   LogOut,
   ChevronLeft,
   ChevronRight,
-  Activity
+  Activity,
+  Rss
 } from 'lucide-react';
 
 const navItems = [
   { name: 'Dashboard', href: '/', icon: LayoutDashboard },
   { name: 'Watchlists', href: '/watchlists', icon: ListFilter },
+  { name: 'RSS Feeds', href: '/feed', icon: Rss },
   { name: 'Insights Feed', href: '/insights', icon: Lightbulb },
   { name: 'Opportunities', href: '/opportunities', icon: TrendingUp },
+  { name: 'Agent Harness', href: '/agents', icon: Bot },
   { name: 'Settings', href: '/settings', icon: Settings },
 ];
 

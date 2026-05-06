@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Backend developer skill for creating domain entities, infrastructure services, and application use cases. Follows clean architecture patterns with proper TypeScript typing and error handling.",
+  "tags": ["backend", "typescript", "domain-entities", "services", "use-cases"],
+  "compatibleRoles": ["backend-developer", "api-developer", "typescript-developer"]
+}

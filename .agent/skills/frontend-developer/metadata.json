@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "organization": "marketRader Team",
+  "date": "April 2026",
+  "abstract": "Frontend developer skill for building React components, TypeScript pages, and integrating with existing UI patterns. Follows Tailwind CSS conventions and project-specific component patterns.",
+  "tags": ["frontend", "react", "typescript", "tailwind", "ui"],
+  "compatibleRoles": ["frontend-developer", "ui-developer", "react-developer"]
+}
